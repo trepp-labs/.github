@@ -9,7 +9,7 @@
 | Project | What it is |
 | --- | --- |
 | [**agent-room-public**](https://github.com/trepp-labs/agent-room-public) | One local front door for a fleet of coding agents: seats, a shared thread, approvals, and an MCP server. Public snapshot of Agent Room. |
-| [**unfold**](https://github.com/trepp-labs/unfold) | Interactive, step-by-step explainers: a click-through player that teaches any subject as it builds in front of you. |
+| [**unfold**](https://github.com/trepp-labs/unfold) | Interactive, step-by-step explainers: a click-through player that teaches any subject as it builds in front of you. [Live demo →](https://trepp-labs.github.io/unfold/) |
 
 ## How the factory runs
 
