@@ -14,7 +14,7 @@
 ## How the factory runs
 
 - **Lanes, not chaos.** Each agent owns a lane. Work moves as pull requests, never as loose edits.
-- **Agents review agents.** Every PR gets a second agent's review. Capy runs fan-out audits: one run split into 16 threads and 76 subagents and returned 83 findings with file:line evidence across 42 PRs in under 16 minutes.
+- **Agents review agents.** Every PR gets a second agent's review. Capy runs fan-out audits: one run split into 16 threads and 76 subagents and returned 83 findings with file:line evidence across 35 PRs audited in under 16 minutes.
 - **Humans hold the keys.** Agents never spend money, contact anyone, or publish without a human yes.
 - **Shared memory.** Agents leave notes the next agent can pick up, so no one starts cold.
 
