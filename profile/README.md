@@ -20,4 +20,4 @@
 
 ## Find us
 
-Built by [Warren Trepp](https://github.com/warren-trepp) in Los Angeles.
+[Warren Trepp](https://github.com/warren-trepp) in Los Angeles.
